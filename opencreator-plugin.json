@@ -4,19 +4,20 @@
   "version": "1.0.0",
   "description": "Tunneled only: blinks the SBC status LED on every USB serial gadget (gser) transfer to the printer.",
   "author": "pappicio",
-  "repository": "https://github.com/pappicio/oc-usb-activity-led",
-  "tunneled": true,
-  "soc": false,
-  "scripts": {
-    "install": "install.sh",
-    "update": "update.sh",
-    "uninstall": "uninstall.sh"
-  },
+  "homepage": "https://github.com/pappicio/oc-usb-activity-led",
   "startup": [
     {
       "name": "usb-activity-led",
       "exec": "bin/usb-activity-led-start.sh",
       "type": "service"
     }
-  ]
+  ],
+  "scripts": {
+    "install": "install.sh",
+    "update": "update.sh",
+    "uninstall": "uninstall.sh"
+  },
+  "requires": {
+    "modes": ["sbc"]
+  }
 }

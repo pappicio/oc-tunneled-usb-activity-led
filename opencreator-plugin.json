@@ -5,6 +5,7 @@
   "description": "Tunneled only: blinks the SBC status LED on every USB serial gadget (gser) transfer to the printer.",
   "author": "pappicio",
   "requires": {
+    "models": ["Creator5", "Creator5Pro"],
     "modes": ["sbc"]
   },
   "scripts": {

@@ -2,7 +2,7 @@
   "id": "oc-tunneled-usb-activity-led",
   "name": "OpenCreator USB Activity LED",
   "version": "1.1.0",
-  "description": "Tunneled only: blinks the SBC status LED on every USB serial gadget (gser) transfer to the printer.",
+  "description": "Tunneled only: blinks the SBC status LED on every USB serial gadget (gser) transfer to the printer. Provided as is, without any warranty: the author accepts no liability of any kind for any damage. Whoever installs or uses it does so at their own risk and under their own full responsibility.",
   "author": "pappicio",
   "requires": {
     "models": ["Creator5", "Creator5Pro"],

@@ -2,8 +2,12 @@
 
 Tunneled only (`"tunneled": true`, `"soc": false`): runs on the SBC that talks to the printer through the USB gadget.
 
-> **Disclaimer:** use this plugin at your own risk. The author takes no responsibility for any damage to the printer,
-> to prints, to property or to people caused by using it.
+> **Disclaimer**
+>
+> This plugin is provided "as is", without warranty of any kind, express or implied. Whoever installs or uses it does so entirely at
+> their own risk and under their own full responsibility. To the maximum extent permitted by law, the author accepts no
+> liability of any kind for any damage, loss or injury, direct or indirect, to the printer, to prints, to property, to data or
+> to people, arising from installing it, using it or not being able to use it. By installing it you accept these terms.
 
 Sets kernel kprobes on `gs_write` / `gs_read_complete` (the gser gadget) and pulses `/sys/class/leds/status_led` for every transfer, so the LED shows the tunnel traffic. Needs root (the service runs as root) and a board with a `status_led`; the installer refuses otherwise (`OC_FORCE=1` overrides).
 
